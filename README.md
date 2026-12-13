@@ -1,11 +1,11 @@
-[![Mohammad Jawad Sfeir, junior full-stack developer in Beirut](banner.png)](https://jawadsf04.github.io/3d-portfolio/)
+[![Mohammad Jawad Sfeir, full-stack developer in Beirut](banner.png)](https://jawadsf04.github.io/3d-portfolio/)
 
 # Hi, I'm Mohammad Jawad Sfeir
 
-**Junior full-stack developer in Beirut, Lebanon.** I build web apps, Windows desktop software and mobile apps, and I take a feature from requirements to tested and delivered.
+**Full-stack developer in Beirut, Lebanon.** I build web apps, Windows desktop software and mobile apps, and I take a feature from requirements to tested and delivered.
 
 - Computer Science graduate, Al-Maaref University (2020 to 2024)
-- Freelance web developer at Projefy, in a team of three, since January 2025
+- Freelance full-stack developer since January 2025, on my own projects and with Projefy
 - Open to full-time roles, freelance projects and collaborations
 
 **[See my portfolio](https://jawadsf04.github.io/3d-portfolio/)** · [Email me](mailto:sfeirmhmd@gmail.com)
